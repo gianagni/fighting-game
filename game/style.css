@@ -1,0 +1,35 @@
+/* Ember Clash: Rooftop Rumble. Page chrome only; the game draws itself. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #140a1c;
+  color: #f5eef5;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+}
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  display: block;
+  background: #241640;
+  border: 2px solid #4a2a52;
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+#hint {
+  margin: 0;
+  max-width: 1280px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #c9b8cc;
+}
